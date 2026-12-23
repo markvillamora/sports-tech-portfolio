@@ -78,6 +78,7 @@ a.p:hover{text-decoration-thickness:2px}
 .side{display:grid;gap:20px}.side .z img{aspect-ratio:1;object-fit:cover;object-position:50% 38%}.side figure+figure .z img{aspect-ratio:2/3}
 .unis p:last-child{margin-top:6px;font-size:16px}
 .scores{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:28px;padding:24px;background:var(--card);border:1px solid var(--line);border-radius:10px;font-size:16px;font-weight:700;line-height:1.35}
+.comp{grid-template-columns:1fr 1fr 1.4fr}.src{font-size:14px;color:var(--mut);margin-top:10px}
 .scores b,.stats b{display:block;font-size:30px;line-height:1.15;color:var(--navy);font-weight:800;letter-spacing:-.01em;margin-bottom:6px}
 .scores span{display:block;font-weight:500;font-size:14px;color:var(--mut);margin-top:4px}
 /* teams */
@@ -145,7 +146,7 @@ body{font-size:17px}.wrap{padding-inline:20px}.sec{padding-block:48px}
 .close .next{grid-column:auto}.close{grid-template-columns:1fr;gap:22px;margin-top:30px;padding-top:24px}.close h3{font-size:19px}.next{font-size:19px}
 .hero .btns{flex-wrap:nowrap;gap:8px}.hero .btn{font-size:15px;padding:12px 15px;white-space:nowrap}
 .side{order:-1;grid-template-columns:1fr 1fr;gap:12px}.side .z img{aspect-ratio:2/3}
-.scores{gap:20px;padding:18px;margin-top:26px}.scores b,.stats b{font-size:26px}
+.scores{gap:20px;padding:18px;margin-top:26px}.comp{grid-template-columns:1fr 1fr}.comp li:last-child{grid-column:1/-1}.scores b,.stats b{font-size:26px}
 .stats{grid-template-columns:1fr;gap:18px}
 .how{margin-top:36px}.how>figure{max-width:260px}.how ol{grid-template-columns:1fr;gap:16px}
 .res{margin-top:36px}thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
@@ -224,10 +225,11 @@ table,tbody,tr,td{display:block;width:auto!important}tr{border-top:1px solid var
 <figure class=""><button class="z" type="button" aria-label="Enlarge photo: Our title slide at the Global Excellent Engineers Competition 2025, with my name as a presenter"><img src="img/changhui.jpg" alt="Mark Villamora on a video call beside the title slide of the project, which lists Mark from the Philippines as one of two presenters" width="1600" height="740" loading="lazy"></button><figcaption>Our title slide at the Global Excellent Engineers Competition 2025, with my name as a presenter</figcaption></figure>
 </div>
 <ul class="scores comp">
-<li><b>1,126</b>Entries in the competition<span>From engineers around the world</span></li>
-<li><b>31</b>Countries and regions<span>Represented by the entries</span></li>
-<li><b>80</b>Teams in the semi-final, ours included<span><a class="p" href="https://cq.cnr.cn/tp/20251103/t20251103_527417001.shtml" target="_blank" rel="noopener">News report by CNR</a>, in Chinese</span></li>
+<li><b>1,126</b>entries</li>
+<li><b>31</b>countries and regions</li>
+<li><b>80</b>teams in the semi-final, including ours</li>
 </ul>
+<p class="src">Source: <a class="p" href="https://cq.cnr.cn/tp/20251103/t20251103_527417001.shtml" target="_blank" rel="noopener">CNR news report</a>, in Chinese</p>
 <div class="two pair">
 <div class="mini"><figure class=""><button class="z" type="button" aria-label="Enlarge photo: An Arduino board with a distance sensor"><img src="img/robot-arduino.jpg" alt="A hand holding a breadboard with an ultrasonic sensor, wired to an Arduino board" width="1200" height="900" loading="lazy"></button><figcaption>An Arduino board with a distance sensor</figcaption></figure><div><h3 class="big">Where it started</h3><p>In high school I joined robotics competitions and built Arduino devices with my teammates. Our energy-harvesting device won first place at the division science and technology fair.</p></div></div>
 <div id="data"><h3 class="big">Knowledge graph of Taiwan’s landmarks</h3><p class="d">Orange Technic Co., Ltd., Kaohsiung, 2026</p><p style="margin-top:10px">Language models can make mistakes about local places. I read web pages about Taiwan’s temples, libraries and landmarks, and sorted what they say into five types, with the links between them.</p>
